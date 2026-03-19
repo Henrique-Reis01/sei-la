@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b08lg36ydmxog"]
+
+[ext_resource type="Texture2D" uid="uid://cka44h7bnri1e" path="res://Asseds/Plataform Cute/Character/Character Example/Sheet/Kevin Idle-Sheet.png" id="1_kelma"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y8w33"]
+atlas = ExtResource("1_kelma")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xa75v"]
+atlas = ExtResource("1_kelma")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58ae2"]
+atlas = ExtResource("1_kelma")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ivevv"]
+atlas = ExtResource("1_kelma")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r6jsd"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_y8w33")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_xa75v")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_58ae2")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_ivevv")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Player" type="Node2D" unique_id=269682246]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=842161136]
+sprite_frames = SubResource("SpriteFrames_r6jsd")
+animation = &"idle"
+frame = 3
+frame_progress = 0.8580281
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1487608492]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1660600828]
